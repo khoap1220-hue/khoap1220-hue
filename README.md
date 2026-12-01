@@ -1,7 +1,7 @@
 # Khoa Phan (Phan Đăng Khoa) 👋
 
 **Independent Systems, Web3 & Custom MCP Engineer (`Rust` · `Go` · `TypeScript` · `Python`)**
-**Former Head of R&D at APECGLOBAL Economic Group (2020–2023, past role)** · **22 Merged Upstream PRs** · **[`khoaphan.dev/services`](https://khoaphan.dev/services/?ref=gh-profile-readme)**
+**Former Head of R&D at APECGLOBAL Economic Group (2020–2023, past role)** · **24 Merged Upstream PRs** · **[`khoaphan.dev/services`](https://khoaphan.dev/services/?ref=gh-profile-readme)**
 
 > **Async-Only Engineering Policy (100% Written Specs & GitHub PRs — No Live Meetings):** All engagements run **100% asynchronously via written specifications, reproducible clean-room PoCs, and GPG-signed pull requests** (`UTC+7` · `< 2h` written response).
 
@@ -139,7 +139,7 @@ Fixed-scope deliverables shipped asynchronously from written specs with automate
 
 ---
 
-### 🚀 Selected Open-Source Contributions *(18 Upstream Organizations • 22 Merged Upstream PRs 🟣 • 1 Credited in `BasedHardware/omi` Main 🟣 • Active Open PRs In Review 🟡)*
+### 🚀 Selected Open-Source Contributions *(23 Upstream Organizations • 24 Merged Upstream PRs 🟣 • 1 Credited in `BasedHardware/omi` Main 🟣 • Active Open PRs In Review 🟡)*
 
 | Repository | Stack | Engineering Scope & Contribution | Exact Status & Verification |
 | :--- | :--- | :--- | :--- |
@@ -158,7 +158,12 @@ Fixed-scope deliverables shipped asynchronously from written specs with automate
 | **[aibtcdev/x402-api](https://github.com/aibtcdev/x402-api)** | `TypeScript` `Cloudflare DO` `sBTC / x402` | Migrate HTTP 402 payment middleware and Durable Object polling engine to strict `X402_RELAY` RPC bindings with 3-stage validation | [PR #150 🟡 Open In Review](https://github.com/aibtcdev/x402-api/pull/150) |
 | **[wraith-protocol/contracts](https://github.com/wraith-protocol/contracts)** | `Rust` `Nervos CKB` `Fuzzing` | Malformed-witness and type-script adversarial fuzz corpus for contract verification | [PR #285 🟣 Merged](https://github.com/wraith-protocol/contracts/pull/285) |
 | **[Miracle656/veil](https://github.com/Miracle656/veil)** | `TypeScript` `React Native` `WebAuthn PRF` | Four notification categories with server sync, passkey PRF claim onboarding, and claim link expiry sweeps | [PR #1350 🟣 Merged](https://github.com/Miracle656/veil/pull/1350) / [PR #1353 🟡 Open In Review](https://github.com/Miracle656/veil/pull/1353) / [PR #1356 🟡 Open In Review](https://github.com/Miracle656/veil/pull/1356) / *(+2 more open PRs)* |
-| **[Lelu-ai/lelu](https://github.com/Lelu-ai/lelu)** | `Open-Source` | feat(sdk-python): send confidence_signal and add signal_from builders | [PR #160 🟣 Merged](https://github.com/Lelu-ai/lelu/pull/160) |
+| **[Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server)** | `Open-Source` | feat(tools): add --strict-params option to reject unrecognized tool parameters | [PR #868 🟣 Merged](https://github.com/Softeria/ms-365-mcp-server/pull/868) |
+| **[openaudr/audr](https://github.com/openaudr/audr)** | `Open-Source` | feat(openmeter): add TypeScript sink for OpenMeter CloudEvents ingest | [PR #118 🟣 Merged](https://github.com/openaudr/audr/pull/118) |
+| **[getrunbase/runbase](https://github.com/getrunbase/runbase)** | `Open-Source` | feat(connectors): add Pipedrive connector | [PR #145 🟣 Merged](https://github.com/getrunbase/runbase/pull/145) |
+| **[Lelu-ai/lelu](https://github.com/Lelu-ai/lelu)** | `Open-Source` | feat(engine): pin MCP tool definitions and scan tool descriptions for injection | [PR #160 🟣 Merged](https://github.com/Lelu-ai/lelu/pull/160) / [PR #185 🟣 Merged](https://github.com/Lelu-ai/lelu/pull/185) |
+| **[decover-tech/kosha](https://github.com/decover-tech/kosha)** | `Open-Source` | feat(python): add AsyncKoshaClient with cancellation and lifecycle management | [PR #611 🟣 Merged](https://github.com/decover-tech/kosha/pull/611) |
+| **[SendDock/senddock-python](https://github.com/SendDock/senddock-python)** | `Open-Source` | feat: add initial SendDock Python SDK (v0.2.0) | [PR #1 🟣 Merged](https://github.com/SendDock/senddock-python/pull/1) |
 | **[zkpayroll/zk-payroll-dashboard](https://github.com/zkpayroll/zk-payroll-dashboard)** | `Open-Source` | feat(archive): disable retention purge while settlement is pending (#859) | [PR #977 🟣 Merged](https://github.com/zkpayroll/zk-payroll-dashboard/pull/977) |
 | **[wraith-protocol/www](https://github.com/wraith-protocol/www)** | `Open-Source` | feat(test): add route-level visual regression coverage across locales and themes (#220) | [PR #231 🟣 Merged](https://github.com/wraith-protocol/www/pull/231) |
 
