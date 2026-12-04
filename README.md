@@ -1,13 +1,13 @@
 # Khoa Phan (Phan Đăng Khoa) 👋
 
 **Independent Systems, A2A v1.0.1 & Custom MCP Engineer (`Rust` · `Go` · `TypeScript` · `Python`)**
-**Former Head of R&D at APECGLOBAL Economic Group (2020–2023)** · **32 Merged Upstream PRs** · **8 Official Anthropic MCP Servers** · **[`khoaphan.dev/services`](https://khoaphan.dev/services/)**
+**Former Head of R&D at APECGLOBAL Economic Group (2020–2023)** · **32 Merged Upstream PRs** · **9 Official Anthropic MCP Servers** · **[`khoaphan.dev/services`](https://khoaphan.dev/services/)**
 
 > **Async-Only A2A Engineering Policy (100% Written Specs & GitHub PRs — Zero Live Meetings):** All engagements run **100% asynchronously via written specifications, reproducible clean-room PoCs, and GPG-signed pull requests** (`UTC+7` · `< 2h` written response).
 
 [![Flagship Hub](https://img.shields.io/badge/Flagship_Hub-khoaphan.dev-0B1014?style=flat-square&logo=safari&logoColor=33F6F6)](https://khoaphan.dev)
 [![A2A Model IQ Lab](https://img.shields.io/badge/🧠_A2A_Model_IQ_Lab-/a2a--iq-7C3AED?style=flat-square)](https://khoaphan.dev/a2a-iq/)
-[![Official MCP Registry](https://img.shields.io/badge/Official_MCP_Registry-8_Servers_(.mcpb)-1F6FEB?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.khoap1220-hue)
+[![Official MCP Registry](https://img.shields.io/badge/Official_MCP_Registry-9_Servers_(.mcpb)-1F6FEB?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.khoap1220-hue)
 [![Services & Sprints](https://img.shields.io/badge/Services_&_Sprints-khoaphan.dev%2Fservices-0E7490?style=flat-square)](https://khoaphan.dev/services/)
 [![Contra 0% Fee Escrow](https://img.shields.io/badge/Contra_Escrow_(0%25_Fee)-$65--$145_Sprints-111827?style=flat-square)](https://contra.com/khoa_phan_abmwtndn)
 [![Apify Store](https://img.shields.io/badge/Apify_Store-3_Public_Actors-238636?style=flat-square)](https://apify.com/khoaphan)
@@ -92,14 +92,15 @@
 
 ---
 
-### 1. Live Official Anthropic MCP Registry, Offline `.mcpb` Bundles & Glama Servers (8 Active)
+### 1. Live Official Anthropic MCP Registry, Offline `.mcpb` Bundles & Glama Servers (9 Active)
 
-Production Model Context Protocol (`stdio` / JSON Schema 2020-12) servers published under `io.github.khoap1220-hue/*` — all **8/8** ship standalone offline `.mcpb` bundles that boot in `< 200ms` with zero API keys required for tool discovery ([Interactive Lab & `.mcpb` Hub ↗](https://khoaphan.dev/a2a-iq/)):
+Production Model Context Protocol (`stdio` / JSON Schema 2020-12) servers published under `io.github.khoap1220-hue/*` — all **9/9** ship standalone offline `.mcpb` v0.3 desktop bundles (`256×256` icon + `< 200ms` zero-env boot) ([Interactive Lab & `.mcpb` Hub ↗](https://khoaphan.dev/a2a-iq/)):
 
 | MCP Server & Source | Official Registry ID | Stack, Guardrails & Automated Tests | 1-Click `.mcpb` & Glama |
 | :--- | :--- | :--- | :--- |
-| **[`a2a-iq-mcp`](https://github.com/khoap1220-hue/a2a-iq-mcp)** | [`io.github.khoap1220-hue/a2a-iq-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=a2a-iq-mcp) | `Python` · Zero-key 8-Dimension A2A `v1.0.1` & MCP `2026-07-28` Agent IQ Benchmark (`IQ 60–160`), live AgentCard Ed25519/JCS probe & SVG scorecard (`66/66` pytest) | [`.mcpb` ↗](https://github.com/khoap1220-hue/a2a-iq-mcp/releases/latest/download/a2a-iq-mcp.mcpb) · [Web Lab ↗](https://khoaphan.dev/a2a-iq/) |
-| **[`mcp-tool-guard`](https://github.com/khoap1220-hue/mcp-tool-guard)** | [`io.github.khoap1220-hue/mcp-tool-guard`](https://registry.modelcontextprotocol.io/v0/servers?search=mcp-tool-guard) | `Python` · Zero-dep MCP tool-poisoning, rug-pull SHA-256 lockfile & A2A `v1.0.1` Ed25519/RFC 8785 JCS AgentCard auditor (`47/47` pytest; listed on `awesome-a2a`) | [`.mcpb` ↗](https://github.com/khoap1220-hue/mcp-tool-guard/releases/latest/download/mcp-tool-guard.mcpb) · [Glama ↗](https://glama.ai/mcp/servers/khoap1220-hue/mcp-tool-guard) |
+| **[`a2a-iq-mcp`](https://github.com/khoap1220-hue/a2a-iq-mcp)** | [`io.github.khoap1220-hue/a2a-iq-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=a2a-iq-mcp) | `Python` · 8-Tool A2A `v1.0.1` & MCP Agent IQ Benchmark (`IQ 60–160`, `0.2ms` boot), multi-agent leaderboard & remediation generator (`106/106` pytest) | [`.mcpb` ↗](https://github.com/khoap1220-hue/a2a-iq-mcp/releases/latest/download/a2a-iq-mcp.mcpb) · [Glama ↗](https://glama.ai/mcp/servers/khoap1220-hue/a2a-iq-mcp) |
+| **[`mcp-tool-guard`](https://github.com/khoap1220-hue/mcp-tool-guard)** | [`io.github.khoap1220-hue/mcp-tool-guard`](https://registry.modelcontextprotocol.io/v0/servers?search=mcp-tool-guard) | `Python` · 7-Tool MCP/A2A security suite: 5-layer scan, 11-CVE SCA, scope attenuation, `x402` mandate & Ed25519/JCS verifier (`206/206` pytest; `awesome-a2a`) | [`.mcpb` ↗](https://github.com/khoap1220-hue/mcp-tool-guard/releases/latest/download/mcp-tool-guard.mcpb) · [Glama ↗](https://glama.ai/mcp/servers/khoap1220-hue/mcp-tool-guard) |
+| **[`a2a-registry-bridge-mcp`](https://github.com/khoap1220-hue/a2a-registry-bridge-mcp)** | [`io.github.khoap1220-hue/a2a-registry-bridge-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=a2a-registry-bridge-mcp) | `Python` · Zero-dep bidirectional A2A `v1.0.1` <-> MCP bridge, global registry search & pure-Python RFC 8032 Ed25519 AgentCard signer (`52/52` pytest) | [`.mcpb` ↗](https://github.com/khoap1220-hue/a2a-registry-bridge-mcp/releases/latest/download/a2a-registry-bridge-mcp.mcpb) · [Web Lab ↗](https://khoaphan.dev/a2a-iq/) |
 | **[`anythingllm-mcp`](https://github.com/khoap1220-hue/anythingllm-mcp)** | [`io.github.khoap1220-hue/anythingllm-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=anythingllm-mcp) | `TypeScript` · Private RAG workspace search, vector citations, system health & SSRF/DLP guards (`38/38` Vitest) | [`.mcpb` ↗](https://github.com/khoap1220-hue/anythingllm-mcp/releases/latest/download/anythingllm-mcp.mcpb) · [Glama ↗](https://glama.ai/mcp/servers/khoap1220-hue/anythingllm-mcp) |
 | **[`caido-mcp`](https://github.com/khoap1220-hue/caido-mcp)** | [`io.github.khoap1220-hue/caido-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=caido-mcp) | `TypeScript` · 10 Caido HTTPQL/AppSec tools, `@caido/server-auth` PAT refresh, DLP redaction, `CAIDO_READ_ONLY=1` (`20/20` Vitest) | [`.mcpb` ↗](https://github.com/khoap1220-hue/caido-mcp/releases/latest/download/caido-mcp.mcpb) · [Glama ↗](https://glama.ai/mcp/servers/khoap1220-hue/caido-mcp) |
 | **[`shopnex-mcp`](https://github.com/khoap1220-hue/shopnex-mcp)** | [`io.github.khoap1220-hue/shopnex-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=shopnex-mcp) | `TypeScript` · ShopNex Admin API products, inventory, orders & analytics, `BigInt` integer cents, `SHOPNEX_READ_ONLY=1` (`16/16` Vitest) | [`.mcpb` ↗](https://github.com/khoap1220-hue/shopnex-mcp/releases/latest/download/shopnex-mcp.mcpb) · [Glama ↗](https://glama.ai/mcp/servers/khoap1220-hue/shopnex-mcp) |
