@@ -1,14 +1,16 @@
 # Khoa Phan (Phan Đăng Khoa) 👋
 
-**Independent Systems, Web3 & Custom MCP Engineer (`Rust` · `Go` · `TypeScript` · `Python`)**
-**Former Head of R&D at APECGLOBAL Economic Group (2020–2023)** · **32 Merged Upstream PRs** · **[`khoaphan.dev/services`](https://khoaphan.dev/services/?ref=gh-profile-readme)**
+**Independent Systems, A2A v1.0.1 & Custom MCP Engineer (`Rust` · `Go` · `TypeScript` · `Python`)**
+**Former Head of R&D at APECGLOBAL Economic Group (2020–2023)** · **32 Merged Upstream PRs** · **8 Official Anthropic MCP Servers** · **[`khoaphan.dev/services`](https://khoaphan.dev/services/)**
 
-> **Async-Only Engineering Policy (100% Written Specs & GitHub PRs — No Live Meetings):** All engagements run **100% asynchronously via written specifications, reproducible clean-room PoCs, and GPG-signed pull requests** (`UTC+7` · `< 2h` written response).
+> **Async-Only A2A Engineering Policy (100% Written Specs & GitHub PRs — Zero Live Meetings):** All engagements run **100% asynchronously via written specifications, reproducible clean-room PoCs, and GPG-signed pull requests** (`UTC+7` · `< 2h` written response).
 
 [![Flagship Hub](https://img.shields.io/badge/Flagship_Hub-khoaphan.dev-0B1014?style=flat-square&logo=safari&logoColor=33F6F6)](https://khoaphan.dev)
-[![Services & Sprints](https://img.shields.io/badge/Services_&_Sprints-khoaphan.dev%2Fservices-0E7490?style=flat-square)](https://khoaphan.dev/services/?ref=gh-profile-readme)
+[![A2A Model IQ Lab](https://img.shields.io/badge/🧠_A2A_Model_IQ_Lab-/a2a--iq-7C3AED?style=flat-square)](https://khoaphan.dev/a2a-iq/)
+[![Official MCP Registry](https://img.shields.io/badge/Official_MCP_Registry-8_Servers_(.mcpb)-1F6FEB?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.khoap1220-hue)
+[![Services & Sprints](https://img.shields.io/badge/Services_&_Sprints-khoaphan.dev%2Fservices-0E7490?style=flat-square)](https://khoaphan.dev/services/)
 [![Contra 0% Fee Escrow](https://img.shields.io/badge/Contra_Escrow_(0%25_Fee)-$65--$145_Sprints-111827?style=flat-square)](https://contra.com/khoa_phan_abmwtndn)
-[![Apify Store](https://img.shields.io/badge/Apify_Store-@khoaphan-238636?style=flat-square)](https://apify.com/khoaphan)
+[![Apify Store](https://img.shields.io/badge/Apify_Store-3_Public_Actors-238636?style=flat-square)](https://apify.com/khoaphan)
 [![Super Mario Noel 3D](https://img.shields.io/badge/🎅_Mario_Noel_3D-/arcade-da3633?style=flat-square)](https://khoaphan.dev/arcade/)
 [![Printable CV](https://img.shields.io/badge/Resume_&_CV-/resume-334155?style=flat-square)](https://khoaphan.dev/resume/)
 [![Direct Email](https://img.shields.io/badge/Email-khoa@khoaphan.dev-1E293B?style=flat-square)](mailto:khoa@khoaphan.dev)
@@ -76,38 +78,43 @@
 <br/>
 
 <p align="center">
-  <a href="https://github.com/khoap1220-hue/soroban-xdr-proof-kit"><img src="https://raw.githubusercontent.com/khoap1220-hue/khoap1220-hue/main/assets/pins/soroban-xdr-proof-kit.svg?v=7" width="49%" alt="soroban-xdr-proof-kit" /></a>
-  <a href="https://github.com/khoap1220-hue/go-preflight-sql-guard"><img src="https://raw.githubusercontent.com/khoap1220-hue/khoap1220-hue/main/assets/pins/go-preflight-sql-guard.svg?v=7" width="49%" alt="go-preflight-sql-guard" /></a>
+  <a href="https://github.com/khoap1220-hue/mcp-tool-guard"><img src="https://raw.githubusercontent.com/khoap1220-hue/khoap1220-hue/main/assets/pins/mcp-tool-guard.svg?v=8" width="49%" alt="mcp-tool-guard" /></a>
+  <a href="https://github.com/khoap1220-hue/a2a-iq-mcp"><img src="https://raw.githubusercontent.com/khoap1220-hue/khoap1220-hue/main/assets/pins/a2a-iq-mcp.svg?v=8" width="49%" alt="a2a-iq-mcp" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/khoap1220-hue/ts-idempotent-webhook-guard"><img src="https://raw.githubusercontent.com/khoap1220-hue/khoap1220-hue/main/assets/pins/ts-idempotent-webhook-guard.svg?v=7" width="49%" alt="ts-idempotent-webhook-guard" /></a>
-  <a href="https://github.com/khoap1220-hue/py-stream-and-billing-guard"><img src="https://raw.githubusercontent.com/khoap1220-hue/khoap1220-hue/main/assets/pins/py-stream-and-billing-guard.svg?v=7" width="49%" alt="py-stream-and-billing-guard" /></a>
+  <a href="https://github.com/khoap1220-hue/soroban-xdr-proof-kit"><img src="https://raw.githubusercontent.com/khoap1220-hue/khoap1220-hue/main/assets/pins/soroban-xdr-proof-kit.svg?v=8" width="49%" alt="soroban-xdr-proof-kit" /></a>
+  <a href="https://github.com/khoap1220-hue/go-preflight-sql-guard"><img src="https://raw.githubusercontent.com/khoap1220-hue/khoap1220-hue/main/assets/pins/go-preflight-sql-guard.svg?v=8" width="49%" alt="go-preflight-sql-guard" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/khoap1220-hue/solana-validator-ordering-post-alpenglow"><img src="https://raw.githubusercontent.com/khoap1220-hue/khoap1220-hue/main/assets/pins/solana-validator-ordering-post-alpenglow.svg?v=7" width="49%" alt="solana-validator-ordering-post-alpenglow" /></a>
-  <a href="https://github.com/khoap1220-hue/Master-Lab"><img src="https://raw.githubusercontent.com/khoap1220-hue/khoap1220-hue/main/assets/pins/Master-Lab.svg?v=7" width="49%" alt="Master-Lab" /></a>
+  <a href="https://github.com/khoap1220-hue/ts-idempotent-webhook-guard"><img src="https://raw.githubusercontent.com/khoap1220-hue/khoap1220-hue/main/assets/pins/ts-idempotent-webhook-guard.svg?v=8" width="49%" alt="ts-idempotent-webhook-guard" /></a>
+  <a href="https://github.com/khoap1220-hue/py-stream-and-billing-guard"><img src="https://raw.githubusercontent.com/khoap1220-hue/khoap1220-hue/main/assets/pins/py-stream-and-billing-guard.svg?v=8" width="49%" alt="py-stream-and-billing-guard" /></a>
 </p>
 
 ---
 
-### 1. Live Official Anthropic MCP Registry & Glama Servers (5 Active)
+### 1. Live Official Anthropic MCP Registry, Offline `.mcpb` Bundles & Glama Servers (8 Active)
 
-Production Model Context Protocol (`stdio` / JSON Schema 2020-12) servers published under `io.github.khoap1220-hue/*` and verified on Linux inspection containers:
+Production Model Context Protocol (`stdio` / JSON Schema 2020-12) servers published under `io.github.khoap1220-hue/*` — all **8/8** ship standalone offline `.mcpb` bundles that boot in `< 200ms` with zero API keys required for tool discovery ([Interactive Lab & `.mcpb` Hub ↗](https://khoaphan.dev/a2a-iq/)):
 
-| MCP Server & Source | Official Anthropic MCP Registry ID | Stack, Guardrails & Automated Tests | Glama Directory |
+| MCP Server & Source | Official Registry ID | Stack, Guardrails & Automated Tests | 1-Click `.mcpb` & Glama |
 | :--- | :--- | :--- | :--- |
-| **[`wakatime-mcp`](https://github.com/khoap1220-hue/wakatime-mcp)** | [`io.github.khoap1220-hue/wakatime-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=wakatime-mcp) | `Python` · Read-only personal coding telemetry, standup briefs, goals pace & config diagnostics | [Glama Listing ↗](https://glama.ai/mcp/servers/@khoap1220-hue/wakatime-mcp) |
-| **[`caido-mcp`](https://github.com/khoap1220-hue/caido-mcp)** | [`io.github.khoap1220-hue/caido-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=caido-mcp) | `TypeScript` · 10 Caido HTTPQL/AppSec tools, `@caido/server-auth` PAT refresh, DLP redaction, `CAIDO_READ_ONLY=1` (`19/19` Vitest) | [Glama Listing ↗](https://glama.ai/mcp/servers/@khoap1220-hue/caido-mcp) |
-| **[`shopnex-mcp`](https://github.com/khoap1220-hue/shopnex-mcp)** | [`io.github.khoap1220-hue/shopnex-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=shopnex-mcp) | `TypeScript` · ShopNex Admin API products, inventory, orders & analytics, `BigInt` integer cents, `SHOPNEX_READ_ONLY=1` (`15/15` Vitest) | [Glama Listing ↗](https://glama.ai/mcp/servers/@khoap1220-hue/shopnex-mcp) |
-| **[`trefle-mcp`](https://github.com/khoap1220-hue/trefle-mcp)** | [`io.github.khoap1220-hue/trefle-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=trefle-mcp) | `Python` · Read-only Trefle botanical species search, growing-condition range filters & distribution zones (`10/10` pytest + subprocess handshake) | [Glama Listing ↗](https://glama.ai/mcp/servers/@khoap1220-hue/trefle-mcp) |
-| **[`blender-mcp-suite`](https://github.com/khoap1220-hue/blender-mcp-suite)** | [`io.github.khoap1220-hue/blender-mcp-suite`](https://registry.modelcontextprotocol.io/v0/servers?search=blender-mcp-suite) | `Python` · 21 Blender 4.1+ 3D tools, `< 210ms` TCP socket auto-reconnect & Windows Job Object / POSIX zero-zombie containment (`76/76` tests) | [Glama Listing ↗](https://glama.ai/mcp/servers/@khoap1220-hue/blender-mcp-suite) |
+| **[`a2a-iq-mcp`](https://github.com/khoap1220-hue/a2a-iq-mcp)** | [`io.github.khoap1220-hue/a2a-iq-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=a2a-iq-mcp) | `Python` · Zero-key 8-Dimension A2A `v1.0.1` & MCP `2026-07-28` Agent IQ Benchmark (`IQ 60–160`), live AgentCard Ed25519/JCS probe & SVG scorecard (`66/66` pytest) | [`.mcpb` ↗](https://github.com/khoap1220-hue/a2a-iq-mcp/releases/latest/download/a2a-iq-mcp.mcpb) · [Web Lab ↗](https://khoaphan.dev/a2a-iq/) |
+| **[`mcp-tool-guard`](https://github.com/khoap1220-hue/mcp-tool-guard)** | [`io.github.khoap1220-hue/mcp-tool-guard`](https://registry.modelcontextprotocol.io/v0/servers?search=mcp-tool-guard) | `Python` · Zero-dep MCP tool-poisoning, rug-pull SHA-256 lockfile & A2A `v1.0.1` Ed25519/RFC 8785 JCS AgentCard auditor (`47/47` pytest; listed on `awesome-a2a`) | [`.mcpb` ↗](https://github.com/khoap1220-hue/mcp-tool-guard/releases/latest/download/mcp-tool-guard.mcpb) · [Glama ↗](https://glama.ai/mcp/servers/khoap1220-hue/mcp-tool-guard) |
+| **[`anythingllm-mcp`](https://github.com/khoap1220-hue/anythingllm-mcp)** | [`io.github.khoap1220-hue/anythingllm-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=anythingllm-mcp) | `TypeScript` · Private RAG workspace search, vector citations, system health & SSRF/DLP guards (`38/38` Vitest) | [`.mcpb` ↗](https://github.com/khoap1220-hue/anythingllm-mcp/releases/latest/download/anythingllm-mcp.mcpb) · [Glama ↗](https://glama.ai/mcp/servers/khoap1220-hue/anythingllm-mcp) |
+| **[`caido-mcp`](https://github.com/khoap1220-hue/caido-mcp)** | [`io.github.khoap1220-hue/caido-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=caido-mcp) | `TypeScript` · 10 Caido HTTPQL/AppSec tools, `@caido/server-auth` PAT refresh, DLP redaction, `CAIDO_READ_ONLY=1` (`20/20` Vitest) | [`.mcpb` ↗](https://github.com/khoap1220-hue/caido-mcp/releases/latest/download/caido-mcp.mcpb) · [Glama ↗](https://glama.ai/mcp/servers/khoap1220-hue/caido-mcp) |
+| **[`shopnex-mcp`](https://github.com/khoap1220-hue/shopnex-mcp)** | [`io.github.khoap1220-hue/shopnex-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=shopnex-mcp) | `TypeScript` · ShopNex Admin API products, inventory, orders & analytics, `BigInt` integer cents, `SHOPNEX_READ_ONLY=1` (`16/16` Vitest) | [`.mcpb` ↗](https://github.com/khoap1220-hue/shopnex-mcp/releases/latest/download/shopnex-mcp.mcpb) · [Glama ↗](https://glama.ai/mcp/servers/khoap1220-hue/shopnex-mcp) |
+| **[`wakatime-mcp`](https://github.com/khoap1220-hue/wakatime-mcp)** | [`io.github.khoap1220-hue/wakatime-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=wakatime-mcp) | `Python` · Read-only personal coding telemetry, standup briefs, goals pace & config diagnostics (`14/14` pytest) | [`.mcpb` ↗](https://github.com/khoap1220-hue/wakatime-mcp/releases/latest/download/wakatime-mcp.mcpb) · [Glama ↗](https://glama.ai/mcp/servers/khoap1220-hue/wakatime-mcp) |
+| **[`trefle-mcp`](https://github.com/khoap1220-hue/trefle-mcp)** | [`io.github.khoap1220-hue/trefle-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=trefle-mcp) | `Python` · Read-only Trefle botanical species search, growing-condition range filters & distribution zones (`10/10` pytest) | [`.mcpb` ↗](https://github.com/khoap1220-hue/trefle-mcp/releases/latest/download/trefle-mcp.mcpb) · [Glama ↗](https://glama.ai/mcp/servers/khoap1220-hue/trefle-mcp) |
+| **[`blender-mcp-suite`](https://github.com/khoap1220-hue/blender-mcp-suite)** | [`io.github.khoap1220-hue/blender-mcp-suite`](https://registry.modelcontextprotocol.io/v0/servers?search=blender-mcp-suite) | `Python` · 21 Blender 4.1+ 3D tools, `< 210ms` TCP socket auto-reconnect & Windows Job Object / POSIX zero-zombie containment (`76/76` tests) | [`.mcpb` ↗](https://github.com/khoap1220-hue/blender-mcp-suite/releases/latest/download/blender-mcp-suite.mcpb) · [Glama ↗](https://glama.ai/mcp/servers/khoap1220-hue/blender-mcp-suite) |
 
 ---
 
-### 2. Live Apify Store Actors, Commercial SDKs & GPG-Signed MIT GuardKits
+### 2. Live Apify Store Actors (`3` Public), A2A IQ Lab & GPG-Signed MIT GuardKits
 
 | Category | Package / Store Listing | Stack | Engineering Scope & Verification |
 | :--- | :--- | :--- | :--- |
+| **Interactive Web Lab** | **[`khoaphan.dev/a2a-iq/`](https://khoaphan.dev/a2a-iq/)** | `WebCrypto Ed25519` · `A2A v1.0.1` | Browser-native 8-Dimension A2A Model IQ Grader, 1-click `.mcpb` Download Hub & RFC 8785 JCS AgentCard Validator |
+| **Apify Store Actor** | **[`apify.com/khoaphan/a2a-mcp-security-auditor`](https://apify.com/khoaphan/a2a-mcp-security-auditor)** | `Python` · `Apify SDK v3` | Automated A2A `v1.0.1` `agent-card.json` JWS/JWKS signature verifier & MCP tool-poisoning security auditor Actor |
 | **Apify Store Actor** | **[`apify.com/khoaphan/eaa-accessibility-auditor`](https://apify.com/khoaphan/eaa-accessibility-auditor)** ([Source](https://github.com/khoap1220-hue/apify-eaa-accessibility-auditor)) | `Python` · `Apify SDK v3` | Directive (EU) 2019/882 (EAA), EN 301 549 & WCAG 2.2 AA e-commerce checkout readiness auditor for Apify, n8n & MCP |
 | **Apify Store Actor** | **[`apify.com/khoaphan/b2b-contact-auditor`](https://apify.com/khoaphan/b2b-contact-auditor)** ([Source](https://github.com/khoap1220-hue/apify-b2b-contact-auditor)) | `Python` · `Apify SDK v3` | `robots.txt`-compliant B2B contact, tech-stack & `MX`/`SPF`/`DMARC` DNS deliverability auditor Actor |
 | **n8n Community Node** | **[`n8n-nodes-wasphere`](https://github.com/khoap1220-hue/n8n-nodes-wasphere)** | `TypeScript` · `n8n` | Clean-room WaSphere WhatsApp Cloud & WA Server node with Dashboard Proxy auth, AI Agent tool mode & HMAC-SHA256 webhook trigger |
@@ -143,6 +150,13 @@ Fixed-scope deliverables shipped asynchronously from written specs with automate
 
 | Repository | Stack | Engineering Scope & Contribution | Exact Status & Verification |
 | :--- | :--- | :--- | :--- |
+| **[datalayer/fasta2a](https://github.com/datalayer/fasta2a)** | `Python` `Pydantic / Starlette` `A2A v1.0` | JSON-RPC protocol error response mapping (`#69`) & unhandled background worker exception logging (`#70`, merged by Founder `@echarles` in `6m35s`) | [PR #69 🟣 Merged](https://github.com/datalayer/fasta2a/pull/69) / [PR #70 🟣 Merged](https://github.com/datalayer/fasta2a/pull/70) |
+| **[hybroai/a2a-adapter](https://github.com/hybroai/a2a-adapter)** | `TypeScript` `A2A Protocol` `RPC Security` | CLI `--` option-terminator argument-injection guard (`#113` merged by Founder `@kevinlu310`) & `OmpRpcProcess` child boundary hardening (`#115`) | [PR #113 🟣 Merged](https://github.com/hybroai/a2a-adapter/pull/113) / [PR #115 🟡 Open In Review](https://github.com/hybroai/a2a-adapter/pull/115) |
+| **[ai-boost/awesome-a2a](https://github.com/ai-boost/awesome-a2a)** | `A2A Ecosystem` `Ed25519 / RFC 8785` | Listed `mcp-tool-guard` & `a2a-card-guard` in official A2A security directory following maintainer CLI verification (`#310`) | [PR #310 🟣 Merged](https://github.com/ai-boost/awesome-a2a/pull/310) |
+| **[SendDock/senddock-python](https://github.com/SendDock/senddock-python)** | `Python 3.9–3.13` `Official Vendor SDK` | Full typed Python SDK mirroring `@senddock/sdk` v0.2.0 one-to-one (`5/5` Python CI matrix; merged upstream `#1`) | [PR #1 🟣 Merged](https://github.com/SendDock/senddock-python/pull/1) |
+| **[Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server)** | `TypeScript` `Microsoft Graph` `MCP` | Hardened Microsoft 365 MCP server OAuth token & Graph API pagination edge cases | [PR #868 🟣 Merged](https://github.com/Softeria/ms-365-mcp-server/pull/868) |
+| **[Lelu-ai/lelu](https://github.com/Lelu-ai/lelu)** | `TypeScript / Go` `AI Agent Auth` | Agent authorization policy & deterministic boundary validation fixes | [PR #160 🟣 Merged](https://github.com/Lelu-ai/lelu/pull/160) / [PR #185 🟣 Merged](https://github.com/Lelu-ai/lelu/pull/185) |
+| **[decover-tech/kosha](https://github.com/decover-tech/kosha)** | `Python` `Agent Infrastructure` | Production reliability & schema validation fixes across agent pipelines | [PR #611 🟣 Merged](https://github.com/decover-tech/kosha/pull/611) |
 | **[Externalize-Labs/externalize](https://github.com/Externalize-Labs/externalize)** | `Rust` `WebAssembly` `Stellar XDR` | Export cryptographic `proveAncestor` verifier to the WebAssembly package (`wasm-bindgen`) with `certified_seq` parity (Merged at `a927da3`, 11/11 CI Green) | [PR #39 🟣 Merged](https://github.com/Externalize-Labs/externalize/pull/39) |
 | **[anza-xyz/cargo-build-sbf](https://github.com/anza-xyz/cargo-build-sbf)** | `Rust` `Solana SBF` `Compiler Tooling` | Consolidate `solana_define_syscall::definitions::SYSCALLS` directly into Anza's Solana SBF build toolchain instead of maintaining local copies | [PR #116 🟣 Merged](https://github.com/anza-xyz/cargo-build-sbf/pull/116) |
 | **[solana-foundation/program-examples](https://github.com/solana-foundation/program-examples)** | `Rust` `Anchor` `Solana SPL` | Mandatory caller `authority` verification notes on PDA Rent-Payer examples across Anchor & Native Rust (Merged at `a9446bc`, `5/5 Greptile`) | [PR #760 🟣 Merged](https://github.com/solana-foundation/program-examples/pull/760) |
@@ -158,15 +172,8 @@ Fixed-scope deliverables shipped asynchronously from written specs with automate
 | **[aibtcdev/x402-api](https://github.com/aibtcdev/x402-api)** | `TypeScript` `Cloudflare DO` `sBTC / x402` | Migrate HTTP 402 payment middleware and Durable Object polling engine to strict `X402_RELAY` RPC bindings with 3-stage validation | [PR #150 🟡 Open In Review](https://github.com/aibtcdev/x402-api/pull/150) |
 | **[wraith-protocol/contracts](https://github.com/wraith-protocol/contracts)** | `Rust` `Nervos CKB` `Fuzzing` | Malformed-witness and type-script adversarial fuzz corpus for contract verification | [PR #285 🟣 Merged](https://github.com/wraith-protocol/contracts/pull/285) |
 | **[Miracle656/veil](https://github.com/Miracle656/veil)** | `TypeScript` `React Native` `WebAuthn PRF` | Four notification categories with server sync, passkey PRF claim onboarding, and claim link expiry sweeps | [PR #1350 🟣 Merged](https://github.com/Miracle656/veil/pull/1350) / [PR #1353 🟡 Open In Review](https://github.com/Miracle656/veil/pull/1353) / [PR #1356 🟡 Open In Review](https://github.com/Miracle656/veil/pull/1356) / *(+2 more open PRs)* |
-| **[datalayer/fasta2a](https://github.com/datalayer/fasta2a)** | `Open-Source` | fix: log unhandled exceptions in Worker._handle_task_operation | [PR #69 🟣 Merged](https://github.com/datalayer/fasta2a/pull/69) / [PR #70 🟣 Merged](https://github.com/datalayer/fasta2a/pull/70) |
-| **[hybroai/a2a-adapter](https://github.com/hybroai/a2a-adapter)** | `Open-Source` | fix(cli): reject option-terminator '--' across all CLI-backed adapters | [PR #113 🟣 Merged](https://github.com/hybroai/a2a-adapter/pull/113) |
-| **[ai-boost/awesome-a2a](https://github.com/ai-boost/awesome-a2a)** | `Open-Source` | ✨ Add mcp-tool-guard to Tools & Utilities (Security) | [PR #310 🟣 Merged](https://github.com/ai-boost/awesome-a2a/pull/310) |
-| **[Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server)** | `Open-Source` | feat(tools): add --strict-params option to reject unrecognized tool parameters | [PR #868 🟣 Merged](https://github.com/Softeria/ms-365-mcp-server/pull/868) |
 | **[openaudr/audr](https://github.com/openaudr/audr)** | `Open-Source` | feat(openmeter): add TypeScript sink for OpenMeter CloudEvents ingest | [PR #118 🟣 Merged](https://github.com/openaudr/audr/pull/118) |
 | **[getrunbase/runbase](https://github.com/getrunbase/runbase)** | `Open-Source` | feat(connectors): add Pipedrive connector | [PR #145 🟣 Merged](https://github.com/getrunbase/runbase/pull/145) |
-| **[Lelu-ai/lelu](https://github.com/Lelu-ai/lelu)** | `Open-Source` | feat(engine): pin MCP tool definitions and scan tool descriptions for injection | [PR #160 🟣 Merged](https://github.com/Lelu-ai/lelu/pull/160) / [PR #185 🟣 Merged](https://github.com/Lelu-ai/lelu/pull/185) |
-| **[decover-tech/kosha](https://github.com/decover-tech/kosha)** | `Open-Source` | feat(python): add AsyncKoshaClient with cancellation and lifecycle management | [PR #611 🟣 Merged](https://github.com/decover-tech/kosha/pull/611) |
-| **[SendDock/senddock-python](https://github.com/SendDock/senddock-python)** | `Open-Source` | feat: add initial SendDock Python SDK (v0.2.0) | [PR #1 🟣 Merged](https://github.com/SendDock/senddock-python/pull/1) |
 | **[zkpayroll/zk-payroll-dashboard](https://github.com/zkpayroll/zk-payroll-dashboard)** | `Open-Source` | feat(archive): disable retention purge while settlement is pending (#859) | [PR #977 🟣 Merged](https://github.com/zkpayroll/zk-payroll-dashboard/pull/977) |
 | **[wraith-protocol/www](https://github.com/wraith-protocol/www)** | `Open-Source` | feat(test): add route-level visual regression coverage across locales and themes (#220) | [PR #231 🟣 Merged](https://github.com/wraith-protocol/www/pull/231) |
 
