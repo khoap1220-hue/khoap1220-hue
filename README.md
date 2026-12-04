@@ -1,13 +1,14 @@
 # Khoa Phan (Phan Đăng Khoa) 👋
 
 **Independent Systems, A2A v1.0.1 & Custom MCP Engineer (`Rust` · `Go` · `TypeScript` · `Python`)**
-**Former Head of R&D at APECGLOBAL Economic Group (2020–2023)** · **32 Merged Upstream PRs** · **9 Official Anthropic MCP Servers** · **[`khoaphan.dev/services`](https://khoaphan.dev/services/)**
+**Former Head of R&D at APECGLOBAL Economic Group (2020–2023)** · **33 Merged Upstream PRs** · **12 Official Anthropic MCP Servers** · **[`khoaphan.dev/a2a-wiki`](https://khoaphan.dev/a2a-wiki/)**
 
 > **Async-Only A2A Engineering Policy (100% Written Specs & GitHub PRs — Zero Live Meetings):** All engagements run **100% asynchronously via written specifications, reproducible clean-room PoCs, and GPG-signed pull requests** (`UTC+7` · `< 2h` written response).
 
 [![Flagship Hub](https://img.shields.io/badge/Flagship_Hub-khoaphan.dev-0B1014?style=flat-square&logo=safari&logoColor=33F6F6)](https://khoaphan.dev)
+[![A2A Protocol Wiki](https://img.shields.io/badge/📚_A2A_v1.0.1_Wiki-/a2a--wiki-0891B2?style=flat-square)](https://khoaphan.dev/a2a-wiki/)
 [![A2A Model IQ Lab](https://img.shields.io/badge/🧠_A2A_Model_IQ_Lab-/a2a--iq-7C3AED?style=flat-square)](https://khoaphan.dev/a2a-iq/)
-[![Official MCP Registry](https://img.shields.io/badge/Official_MCP_Registry-9_Servers_(.mcpb)-1F6FEB?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.khoap1220-hue)
+[![Official MCP Registry](https://img.shields.io/badge/Official_MCP_Registry-12_Servers_(.mcpb_v0.3)-1F6FEB?style=flat-square)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.khoap1220-hue)
 [![Services & Sprints](https://img.shields.io/badge/Services_&_Sprints-khoaphan.dev%2Fservices-0E7490?style=flat-square)](https://khoaphan.dev/services/)
 [![Contra 0% Fee Escrow](https://img.shields.io/badge/Contra_Escrow_(0%25_Fee)-$65--$145_Sprints-111827?style=flat-square)](https://contra.com/khoa_phan_abmwtndn)
 [![Apify Store](https://img.shields.io/badge/Apify_Store-3_Public_Actors-238636?style=flat-square)](https://apify.com/khoaphan)
@@ -147,12 +148,12 @@ Fixed-scope deliverables shipped asynchronously from written specs with automate
 
 ---
 
-### 🚀 Selected Open-Source Contributions *(26 Upstream Organizations • 32 Merged Upstream PRs 🟣 • 1 Credited in `BasedHardware/omi` Main 🟣 • Active Open PRs In Review 🟡)*
+### 🚀 Selected Open-Source Contributions *(26 Upstream Organizations • 33 Merged Upstream PRs 🟣 • 1 Credited in `BasedHardware/omi` Main 🟣 • Active Open PRs In Review 🟡)*
 
 | Repository | Stack | Engineering Scope & Contribution | Exact Status & Verification |
 | :--- | :--- | :--- | :--- |
 | **[datalayer/fasta2a](https://github.com/datalayer/fasta2a)** | `Python` `Pydantic / Starlette` `A2A v1.0` | JSON-RPC protocol error response mapping (`#69`) & unhandled background worker exception logging (`#70`, merged by Founder `@echarles` in `6m35s`) | [PR #69 🟣 Merged](https://github.com/datalayer/fasta2a/pull/69) / [PR #70 🟣 Merged](https://github.com/datalayer/fasta2a/pull/70) |
-| **[hybroai/a2a-adapter](https://github.com/hybroai/a2a-adapter)** | `TypeScript` `A2A Protocol` `RPC Security` | CLI `--` option-terminator argument-injection guard (`#113` merged by Founder `@kevinlu310`) & `OmpRpcProcess` child boundary hardening (`#115`) | [PR #113 🟣 Merged](https://github.com/hybroai/a2a-adapter/pull/113) / [PR #115 🟡 Open In Review](https://github.com/hybroai/a2a-adapter/pull/115) |
+| **[hybroai/a2a-adapter](https://github.com/hybroai/a2a-adapter)** | `TypeScript` `A2A Protocol` `RPC Security` | CLI `--` option-terminator argument-injection guard (`#113` merged by Founder `@kevinlu310`) & `OmpRpcProcess` child boundary hardening (`#115`) | [PR #113 🟣 Merged](https://github.com/hybroai/a2a-adapter/pull/113) / [PR #115 🟣 Merged](https://github.com/hybroai/a2a-adapter/pull/115) |
 | **[ai-boost/awesome-a2a](https://github.com/ai-boost/awesome-a2a)** | `A2A Ecosystem` `Ed25519 / RFC 8785` | Listed `mcp-tool-guard` & `a2a-card-guard` in official A2A security directory following maintainer CLI verification (`#310`) | [PR #310 🟣 Merged](https://github.com/ai-boost/awesome-a2a/pull/310) |
 | **[SendDock/senddock-python](https://github.com/SendDock/senddock-python)** | `Python 3.9–3.13` `Official Vendor SDK` | Full typed Python SDK mirroring `@senddock/sdk` v0.2.0 one-to-one (`5/5` Python CI matrix; merged upstream `#1`) | [PR #1 🟣 Merged](https://github.com/SendDock/senddock-python/pull/1) |
 | **[Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server)** | `TypeScript` `Microsoft Graph` `MCP` | Hardened Microsoft 365 MCP server OAuth token & Graph API pagination edge cases | [PR #868 🟣 Merged](https://github.com/Softeria/ms-365-mcp-server/pull/868) |
