@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="140" viewBox="0 0 440 140" fill="none">
+  <!-- 3D Extruded Depth Base Shadow -->
+  <rect x="5" y="5" width="433" height="133" rx="8" fill="#05080f" stroke="#f0883e" stroke-opacity="0.40" stroke-width="1"/>
+  <!-- Main Card Surface -->
+  <rect x="1" y="1" width="433" height="133" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <line x1="12" y1="2" x2="422" y2="2" stroke="#ff7b72" stroke-opacity="0.65" stroke-width="1.5"/>
+  <g transform="translate(16, 18)">
+    <!-- 3D Isometric Mini Cube Icon -->
+    <polygon points="8,0 16,4 8,8 0,4" fill="#ff7b72" fill-opacity="0.95"/>
+    <polygon points="0,4 8,8 8,17 0,13" fill="#f0883e" fill-opacity="0.75"/>
+    <polygon points="8,8 16,4 16,13 8,17" fill="#f0883e" fill-opacity="0.45"/>
+    <text x="24" y="13" fill="#58a6ff" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700">caido-mcp</text>
+    <rect x="272" y="-1" width="134" height="18" rx="9" fill="#161b22" stroke="#f0883e" stroke-width="1"/>
+    <text x="339" y="11" fill="#ff7b72" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10" font-weight="600" text-anchor="middle">Official MCP • Glama A</text>
+  </g>
+  <text x="16" y="57" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.8">Official Anthropic Registry MCP server for Caido AppSec proxy:</text>
+  <text x="16" y="75" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.8">10 HTTPQL tools, PAT auto-refresh, DLP redaction &amp; Read-Only lock.</text>
+  <g transform="translate(16, 108)">
+    <circle cx="6" cy="-4" r="6" fill="#f0883e"/>
+    <text x="18" y="0" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">TypeScript</text>
+    <text x="135" y="0" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12">MIT License</text>
+    <text x="245" y="0" fill="#3fb950" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">✔ 19/19 Vitest PASS</text>
+  </g>
+</svg>
