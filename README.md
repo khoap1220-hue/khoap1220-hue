@@ -139,7 +139,7 @@ Fixed-scope deliverables shipped asynchronously from written specs with automate
 
 ---
 
-### 🚀 Selected Open-Source Contributions *(23 Upstream Organizations • 28 Merged Upstream PRs 🟣 • 1 Credited in `BasedHardware/omi` Main 🟣 • Active Open PRs In Review 🟡)*
+### 🚀 Selected Open-Source Contributions *(24 Upstream Organizations • 28 Merged Upstream PRs 🟣 • 1 Credited in `BasedHardware/omi` Main 🟣 • Active Open PRs In Review 🟡)*
 
 | Repository | Stack | Engineering Scope & Contribution | Exact Status & Verification |
 | :--- | :--- | :--- | :--- |
@@ -158,6 +158,7 @@ Fixed-scope deliverables shipped asynchronously from written specs with automate
 | **[aibtcdev/x402-api](https://github.com/aibtcdev/x402-api)** | `TypeScript` `Cloudflare DO` `sBTC / x402` | Migrate HTTP 402 payment middleware and Durable Object polling engine to strict `X402_RELAY` RPC bindings with 3-stage validation | [PR #150 🟡 Open In Review](https://github.com/aibtcdev/x402-api/pull/150) |
 | **[wraith-protocol/contracts](https://github.com/wraith-protocol/contracts)** | `Rust` `Nervos CKB` `Fuzzing` | Malformed-witness and type-script adversarial fuzz corpus for contract verification | [PR #285 🟣 Merged](https://github.com/wraith-protocol/contracts/pull/285) |
 | **[Miracle656/veil](https://github.com/Miracle656/veil)** | `TypeScript` `React Native` `WebAuthn PRF` | Four notification categories with server sync, passkey PRF claim onboarding, and claim link expiry sweeps | [PR #1350 🟣 Merged](https://github.com/Miracle656/veil/pull/1350) / [PR #1353 🟡 Open In Review](https://github.com/Miracle656/veil/pull/1353) / [PR #1356 🟡 Open In Review](https://github.com/Miracle656/veil/pull/1356) / *(+2 more open PRs)* |
+| **[datalayer/fasta2a](https://github.com/datalayer/fasta2a)** | `Open-Source` | fix: return JSON-RPC 2.0 error responses instead of 500 on malformed requests | [PR #69 🟣 Merged](https://github.com/datalayer/fasta2a/pull/69) |
 | **[Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server)** | `Open-Source` | feat(tools): add --strict-params option to reject unrecognized tool parameters | [PR #868 🟣 Merged](https://github.com/Softeria/ms-365-mcp-server/pull/868) |
 | **[openaudr/audr](https://github.com/openaudr/audr)** | `Open-Source` | feat(openmeter): add TypeScript sink for OpenMeter CloudEvents ingest | [PR #118 🟣 Merged](https://github.com/openaudr/audr/pull/118) |
 | **[getrunbase/runbase](https://github.com/getrunbase/runbase)** | `Open-Source` | feat(connectors): add Pipedrive connector | [PR #145 🟣 Merged](https://github.com/getrunbase/runbase/pull/145) |
