@@ -1,7 +1,7 @@
 # Khoa Phan (Phan Đăng Khoa) 👋
 
 **Independent Systems, A2A v1.0.1 & Custom MCP Engineer (`Rust` · `Go` · `TypeScript` · `Python`)**
-**Former Head of R&D at APECGLOBAL Economic Group (2020–2023)** · **33 Merged Upstream PRs** · **12 Official Anthropic MCP Servers** · **[`khoaphan.dev/a2a-wiki`](https://khoaphan.dev/a2a-wiki/)**
+**Former Head of R&D at APECGLOBAL Economic Group (2020–2023)** · **34 Merged Upstream PRs** · **12 Official Anthropic MCP Servers** · **[`khoaphan.dev/a2a-wiki`](https://khoaphan.dev/a2a-wiki/)**
 
 > **Async-Only A2A Engineering Policy (100% Written Specs & GitHub PRs — Zero Live Meetings):** All engagements run **100% asynchronously via written specifications, reproducible clean-room PoCs, and GPG-signed pull requests** (`UTC+7` · `< 2h` written response).
 
@@ -151,11 +151,11 @@ Fixed-scope deliverables shipped asynchronously from written specs with automate
 
 ---
 
-### 🚀 Selected Open-Source Contributions *(26 Upstream Organizations • 33 Merged Upstream PRs 🟣 • 1 Credited in `BasedHardware/omi` Main 🟣 • Active Open PRs In Review 🟡)*
+### 🚀 Selected Open-Source Contributions *(26 Upstream Organizations • 34 Merged Upstream PRs 🟣 • 1 Credited in `BasedHardware/omi` Main 🟣 • Active Open PRs In Review 🟡)*
 
 | Repository | Stack | Engineering Scope & Contribution | Exact Status & Verification |
 | :--- | :--- | :--- | :--- |
-| **[datalayer/fasta2a](https://github.com/datalayer/fasta2a)** | `Python` `Pydantic / Starlette` `A2A v1.0` | JSON-RPC protocol error response mapping (`#69`) & unhandled background worker exception logging (`#70`, merged by Founder `@echarles` in `6m35s`) | [PR #69 🟣 Merged](https://github.com/datalayer/fasta2a/pull/69) / [PR #70 🟣 Merged](https://github.com/datalayer/fasta2a/pull/70) |
+| **[datalayer/fasta2a](https://github.com/datalayer/fasta2a)** | `Python` `Pydantic / Starlette` `A2A v1.0` | JSON-RPC protocol error response mapping (`#69`) & unhandled background worker exception logging (`#70`, merged by Founder `@echarles` in `6m35s`) | [PR #69 🟣 Merged](https://github.com/datalayer/fasta2a/pull/69) / [PR #70 🟣 Merged](https://github.com/datalayer/fasta2a/pull/70) / [PR #71 🟣 Merged](https://github.com/datalayer/fasta2a/pull/71) |
 | **[hybroai/a2a-adapter](https://github.com/hybroai/a2a-adapter)** | `TypeScript` `A2A Protocol` `RPC Security` | CLI `--` option-terminator argument-injection guard (`#113`) & Founder-invited `OmpRpcProcess` child boundary hardening (`#115`, both merged by Founder `@kevinlu310`) | [PR #113 🟣 Merged](https://github.com/hybroai/a2a-adapter/pull/113) / [PR #115 🟣 Merged](https://github.com/hybroai/a2a-adapter/pull/115) |
 | **[ai-boost/awesome-a2a](https://github.com/ai-boost/awesome-a2a)** | `A2A Ecosystem` `Ed25519 / RFC 8785` | Listed `mcp-tool-guard` & `a2a-card-guard` in official A2A security directory following maintainer CLI verification (`#310`) | [PR #310 🟣 Merged](https://github.com/ai-boost/awesome-a2a/pull/310) |
 | **[SendDock/senddock-python](https://github.com/SendDock/senddock-python)** | `Python 3.9–3.13` `Official Vendor SDK` | Full typed Python SDK mirroring `@senddock/sdk` v0.2.0 one-to-one (`5/5` Python CI matrix; merged upstream `#1`) | [PR #1 🟣 Merged](https://github.com/SendDock/senddock-python/pull/1) |
