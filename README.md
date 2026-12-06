@@ -1,7 +1,7 @@
 # Khoa Phan (Phan Đăng Khoa) 👋
 
 **Independent Systems, A2A v1.0.1 & Custom MCP Engineer (`Rust` · `Go` · `TypeScript` · `Python`)**
-**Former Head of R&D at APECGLOBAL Economic Group (2020–2023)** · **38 Merged Upstream PRs** · **12 Official Anthropic MCP Servers** · **[`khoaphan.dev/a2a-wiki`](https://khoaphan.dev/a2a-wiki/)**
+**Former Head of R&D at APECGLOBAL Economic Group (2020–2023)** · **39 Merged Upstream PRs** · **12 Official Anthropic MCP Servers** · **[`khoaphan.dev/a2a-wiki`](https://khoaphan.dev/a2a-wiki/)**
 
 > **Async-Only A2A Engineering Policy (100% Written Specs & GitHub PRs — Zero Live Meetings):** All engagements run **100% asynchronously via written specifications, reproducible clean-room PoCs, and GPG-signed pull requests** (`UTC+7` · `< 2h` written response).
 
@@ -151,7 +151,7 @@ Fixed-scope deliverables shipped asynchronously from written specs with automate
 
 ---
 
-### 🚀 Selected Open-Source Contributions *(30 Upstream Organizations • 38 Merged Upstream PRs 🟣 • 1 Credited in `BasedHardware/omi` Main 🟣 • Active Open PRs In Review 🟡)*
+### 🚀 Selected Open-Source Contributions *(30 Upstream Organizations • 39 Merged Upstream PRs 🟣 • 1 Credited in `BasedHardware/omi` Main 🟣 • Active Open PRs In Review 🟡)*
 
 | Repository | Stack | Engineering Scope & Contribution | Exact Status & Verification |
 | :--- | :--- | :--- | :--- |
@@ -180,7 +180,7 @@ Fixed-scope deliverables shipped asynchronously from written specs with automate
 | **[wraith-protocol/contracts](https://github.com/wraith-protocol/contracts)** | `Rust` `Nervos CKB` `Fuzzing` | Malformed-witness and type-script adversarial fuzz corpus for contract verification | [PR #285 🟣 Merged](https://github.com/wraith-protocol/contracts/pull/285) |
 | **[Miracle656/veil](https://github.com/Miracle656/veil)** | `TypeScript` `React Native` `WebAuthn PRF` | Four notification categories with server sync, passkey PRF claim onboarding, and claim link expiry sweeps | [PR #1350 🟣 Merged](https://github.com/Miracle656/veil/pull/1350) / [PR #1353 🟡 Open In Review](https://github.com/Miracle656/veil/pull/1353) / [PR #1356 🟡 Open In Review](https://github.com/Miracle656/veil/pull/1356) / *(+2 more open PRs)* |
 | **[Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers)** | `Open-Source` | Add a2a-iq-mcp to Testing & QA | [PR #748 🟣 Merged](https://github.com/Sagargupta16/awesome-mcp-servers/pull/748) |
-| **[TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)** | `Open-Source` | Add mcp-tool-guard to Security | [PR #8082 🟣 Merged](https://github.com/TensorBlock/awesome-mcp-servers/pull/8082) |
+| **[TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)** | `Open-Source` | Add a2a-iq-mcp to Developer Productivity & Utilities | [PR #8082 🟣 Merged](https://github.com/TensorBlock/awesome-mcp-servers/pull/8082) / [PR #8089 🟣 Merged](https://github.com/TensorBlock/awesome-mcp-servers/pull/8089) |
 | **[openaudr/audr](https://github.com/openaudr/audr)** | `Open-Source` | feat(openmeter): add TypeScript sink for OpenMeter CloudEvents ingest | [PR #118 🟣 Merged](https://github.com/openaudr/audr/pull/118) |
 | **[getrunbase/runbase](https://github.com/getrunbase/runbase)** | `Open-Source` | feat(connectors): add Pipedrive connector | [PR #145 🟣 Merged](https://github.com/getrunbase/runbase/pull/145) |
 | **[zkpayroll/zk-payroll-dashboard](https://github.com/zkpayroll/zk-payroll-dashboard)** | `Open-Source` | feat(archive): disable retention purge while settlement is pending (#859) | [PR #977 🟣 Merged](https://github.com/zkpayroll/zk-payroll-dashboard/pull/977) |
