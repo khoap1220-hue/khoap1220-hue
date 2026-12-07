@@ -1,7 +1,7 @@
 # Khoa Phan (Phan Đăng Khoa) 👋
 
 **Independent Systems, A2A v1.0.1 & Custom MCP Engineer (`Rust` · `Go` · `TypeScript` · `Python`)**
-**Former Head of R&D at APECGLOBAL Economic Group (2020–2023)** · **40 Merged Upstream PRs** · **12 Official Anthropic MCP Servers** · **[`khoaphan.dev/a2a-wiki`](https://khoaphan.dev/a2a-wiki/)**
+**Former Head of R&D at APECGLOBAL Economic Group (2020–2023)** · **42 Merged Upstream PRs** · **12 Official Anthropic MCP Servers** · **[`khoaphan.dev/a2a-wiki`](https://khoaphan.dev/a2a-wiki/)**
 
 > **Async-Only A2A Engineering Policy (100% Written Specs & GitHub PRs — Zero Live Meetings):** All engagements run **100% asynchronously via written specifications, reproducible clean-room PoCs, and GPG-signed pull requests** (`UTC+7` · `< 2h` written response).
 
@@ -151,17 +151,17 @@ Fixed-scope deliverables shipped asynchronously from written specs with automate
 
 ---
 
-### 🚀 Selected Open-Source Contributions *(31 Upstream Organizations • 40 Merged Upstream PRs 🟣 • 1 Credited in `BasedHardware/omi` Main 🟣 • Active Open PRs In Review 🟡)*
+### 🚀 Selected Open-Source Contributions *(31 Upstream Organizations • 42 Merged Upstream PRs 🟣 • 1 Credited in `BasedHardware/omi` Main 🟣 • Active Open PRs In Review 🟡)*
 
 | Repository | Stack | Engineering Scope & Contribution | Exact Status & Verification |
 | :--- | :--- | :--- | :--- |
 | **[datalayer/fasta2a](https://github.com/datalayer/fasta2a)** | `Python` `Pydantic / Starlette` `A2A v1.0` | JSON-RPC protocol error response mapping (`#69`), unhandled background worker exception logging (`#70`), & PyPI package URL metadata fix (`#71` — all `3` merged by CEO `@echarles` in `2m`–`6m35s`) | [PR #69 🟣 Merged](https://github.com/datalayer/fasta2a/pull/69) / [PR #70 🟣 Merged](https://github.com/datalayer/fasta2a/pull/70) / [PR #71 🟣 Merged](https://github.com/datalayer/fasta2a/pull/71) |
 | **[datalayer/jupyter-mcp-server](https://github.com/datalayer/jupyter-mcp-server)** | `Python` `Jupyter RTC / YDoc` `MCP` | Flush pending `DocumentRoom` notebook edits & execution outputs before RTC room cleanup across all `7` cell tools (`#517`, `150` tests green) | [PR #517 🟡 Open In Review](https://github.com/datalayer/jupyter-mcp-server/pull/517) |
-| **[hybroai/hybro](https://github.com/hybroai/hybro)** | `Python` `FastAPI / LLM Gateway` `Zero-Secret` | Dynamic runtime & OAuth provider credential redaction across streamed replies, HITL prompts, and `error.agent_message` (`#315`, `8/8` CI suites green, merged by Founder `@kevinlu310`) | [PR #315 🟣 Merged](https://github.com/hybroai/hybro/pull/315) |
+| **[hybroai/hybro](https://github.com/hybroai/hybro)** | `Python` `FastAPI / LLM Gateway` `Zero-Secret` | Dynamic runtime & OAuth provider credential redaction across streamed replies, HITL prompts, and `error.agent_message` (`#315`, `8/8` CI suites green, merged by Founder `@kevinlu310`) | [PR #315 🟣 Merged](https://github.com/hybroai/hybro/pull/315) / [PR #321 🟣 Merged](https://github.com/hybroai/hybro/pull/321) |
 | **[hybroai/a2a-adapter](https://github.com/hybroai/a2a-adapter)** | `TypeScript` `A2A Protocol` `RPC Security` | CLI `--` option-terminator argument-injection guard (`#113`) & Founder-invited `OmpRpcProcess` child boundary hardening (`#115`, both merged by Founder `@kevinlu310`) | [PR #113 🟣 Merged](https://github.com/hybroai/a2a-adapter/pull/113) / [PR #115 🟣 Merged](https://github.com/hybroai/a2a-adapter/pull/115) |
 | **[ai-boost/awesome-a2a](https://github.com/ai-boost/awesome-a2a)** | `A2A Ecosystem` `Ed25519 / RFC 8785` | Listed `mcp-tool-guard`, `a2a-live-node` (`message/send` live RPC verified by maintainer), & `a2a-iq-mcp` in official A2A directory (`#310` & `#314`, both merged by `@ai-boost`) | [PR #310 🟣 Merged](https://github.com/ai-boost/awesome-a2a/pull/310) / [PR #314 🟣 Merged](https://github.com/ai-boost/awesome-a2a/pull/314) |
 | **[SendDock/senddock-python](https://github.com/SendDock/senddock-python)** | `Python 3.9–3.13` `Official Vendor SDK` | Full typed Python SDK mirroring `@senddock/sdk` v0.2.0 one-to-one (`5/5` Python CI matrix; merged upstream `#1`) | [PR #1 🟣 Merged](https://github.com/SendDock/senddock-python/pull/1) |
-| **[Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server)** | `TypeScript` `Microsoft Graph` `MCP` | Hardened Microsoft 365 MCP server OAuth token & Graph API pagination edge cases | [PR #868 🟣 Merged](https://github.com/Softeria/ms-365-mcp-server/pull/868) |
+| **[Softeria/ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server)** | `TypeScript` `Microsoft Graph` `MCP` | Hardened Microsoft 365 MCP server OAuth token & Graph API pagination edge cases | [PR #868 🟣 Merged](https://github.com/Softeria/ms-365-mcp-server/pull/868) / [PR #878 🟣 Merged](https://github.com/Softeria/ms-365-mcp-server/pull/878) |
 | **[Lelu-ai/lelu](https://github.com/Lelu-ai/lelu)** | `TypeScript / Go` `AI Agent Auth` | Agent authorization policy & deterministic boundary validation fixes | [PR #160 🟣 Merged](https://github.com/Lelu-ai/lelu/pull/160) / [PR #185 🟣 Merged](https://github.com/Lelu-ai/lelu/pull/185) |
 | **[decover-tech/kosha](https://github.com/decover-tech/kosha)** | `Python` `Agent Infrastructure` | Production reliability & schema validation fixes across agent pipelines | [PR #611 🟣 Merged](https://github.com/decover-tech/kosha/pull/611) |
 | **[Externalize-Labs/externalize](https://github.com/Externalize-Labs/externalize)** | `Rust` `WebAssembly` `Stellar XDR` | Export cryptographic `proveAncestor` verifier to the WebAssembly package (`wasm-bindgen`) with `certified_seq` parity (Merged at `a927da3`, 11/11 CI Green) | [PR #39 🟣 Merged](https://github.com/Externalize-Labs/externalize/pull/39) |
