@@ -1,7 +1,7 @@
 # Khoa Phan (Phan Đăng Khoa)
 
 **Systems, AI/MCP Security & A2A Protocol Engineer (`Rust` · `Go` · `TypeScript` · `Python`)**
-**Former Head of R&D at APECGLOBAL Economic Group (2020–2023)** · **42 Merged Upstream PRs (`46` Total External Merges)** · **12 Official Anthropic MCP Registry Servers (`.mcpb v0.3`)**
+**Former Head of R&D at APECGLOBAL Economic Group (2020–2023)** · **43 Merged Upstream PRs (`46` Total External Merges)** · **12 Official Anthropic MCP Registry Servers (`.mcpb v0.3`)**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-khoaphan.dev-0B1014?style=flat-square&logo=safari&logoColor=33F6F6)](https://khoaphan.dev)
 [![MCP Guard](https://img.shields.io/badge/Flagship-mcp--tool--guard-00c853?style=flat-square&logo=shield&logoColor=white)](https://github.com/khoap1220-hue/mcp-tool-guard)
