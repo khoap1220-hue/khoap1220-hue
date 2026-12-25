@@ -14,7 +14,7 @@
 
 ## Verified Security & Open-Source Proof
 
-| Evidence | Scope & Outcome | Direct Link |
+| Evidence | Scope & Outcome | Verification Link |
 |---|---|---|
 | **Published Security Advisory (`CWE-863`, Medium)** | `Lelu-ai/lelu` — session taint, MCP tool schema key scanning, HTTP gateway ownership & approval error-handling fixes (`engine 0.4.11`, `lelu-mcp 0.1.11`) | [GHSA-6ghm-pvrh-jwrp](https://github.com/Lelu-ai/lelu/security/advisories/GHSA-6ghm-pvrh-jwrp) |
 | **59 External Merged PRs (33 Orgs)** | `solana-foundation`, `anza-xyz`, `SakanaAI`, `Lelu-ai`, `datalayer`, `hybroai`, `Softeria`, `unitaryfoundation`, `tldr-pages`, `taskade`, `scadastrangelove` & more (excludes self-owned repos) | [Live GitHub search](https://github.com/pulls?q=is%3Apr+author%3Akhoap1220-hue+is%3Amerged+-user%3Akhoap1220-hue) |
@@ -29,7 +29,7 @@ Three zero-dependency, MIT-licensed open-source tools for securing MCP configs, 
 |---|---|---|
 | **Guard** | [argonmesh/mcp-tool-guard](https://github.com/argonmesh/mcp-tool-guard) (`v1.0.0`) | Offline scanner for Claude Code, Cursor, Windsurf & VS Code `mcp.json` — catches leaked API keys, unpinned `npx -y` hooks & tool rug-pulls in `<30ms` (`0` deps, `247` tests) |
 | **Index** | [argonmesh/security-index](https://github.com/argonmesh/security-index) (`Rubric v2.0.0`) | Daily read-only passive security index — `523` endpoints in `data/security-index.json` (`500` MCP + `23` A2A) & `717` live cards on [argonmesh.com/index/](https://argonmesh.com/index/) — zero pay-to-score, reproducible locally |
-| **Shield** | [argonmesh/argonmesh-proxy](https://github.com/argonmesh/argonmesh-proxy) (`v1.3.0`) · [argonmesh/argonmesh-gate](https://github.com/argonmesh/argonmesh-gate) (`v1.5.1`) | Self-hosted `x402` spending firewall (SQLite WAL caps, Ed25519 Quote-Lock, hash-chained audit logs) + CLI / [GitHub Action](https://github.com/marketplace/actions/argonmesh-gate-a2a-hybrid-pqc-conformance) CI gate |
+| **Shield** | [argonmesh/argonmesh-proxy](https://github.com/argonmesh/argonmesh-proxy) (`v1.3.0`)<br>[argonmesh/argonmesh-gate](https://github.com/argonmesh/argonmesh-gate) (`v1.5.1`) | Self-hosted `x402` spending firewall (SQLite WAL caps, Ed25519 Quote-Lock, hash-chained audit logs) + CLI / [GitHub Action](https://github.com/marketplace/actions/argonmesh-gate-a2a-hybrid-pqc-conformance) CI gate |
 
 ### Run in 10 Seconds (Zero Upload)
 
@@ -38,13 +38,14 @@ Three zero-dependency, MIT-licensed open-source tools for securing MCP configs, 
 uvx --from argonmesh-mcp-guard==1.0.0 mcp-tool-guard
 
 # Shield (Gate) — probe live x402 v2 endpoint & verify Ed25519 notary receipt (exit 0 on pass)
-pip install argonmesh-gate==1.5.1 && argonmesh-gate probe-x402 https://a2a-live-node.khoap1220.workers.dev/x402/testnet/audit --verify-notary
+pip install argonmesh-gate==1.5.1 && argonmesh-gate probe-x402 \
+  https://a2a-live-node.khoap1220.workers.dev/x402/testnet/audit --verify-notary
 ```
 
 ```text
-# Verified 2026-12-25 output (isolated venv, synthetic poisoned mcp.json + live x402 testnet):
-mcp-tool-guard v1.0.0 -> rc=3 (12.7ms, 0B uploaded) | CRITICAL MCP-LOCAL-001 + HIGH MCP-LOCAL-002 | Score 55/100 (D)
-argonmesh-gate v1.5.1 -> rc=0 (3.1s) | PASS 100/100 | HTTP 402 x402_version=2 | HSTS + SPEC_CLASS_09 + well-known
+# Verified 2026-12-25 (isolated venv, poisoned mcp.json + live x402 testnet):
+mcp-tool-guard v1.0.0 -> rc=3 (12.7ms, 0B upload) | MCP-LOCAL-001 + MCP-LOCAL-002 | 55/100 (D)
+argonmesh-gate v1.5.1 -> rc=0 (3.1s) | PASS 100/100 | HTTP 402 x402_v2 | HSTS + SPEC_CLASS_09
 ```
 
 > Prefer no install? Drop a local `mcp.json` into the client-side browser auditor (zero bytes uploaded): [argonmesh.com/index/#mcp-auditor](https://argonmesh.com/index/#mcp-auditor) · [khoaphan.dev/mcp/](https://khoaphan.dev/mcp/)
